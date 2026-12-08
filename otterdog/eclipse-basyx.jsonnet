@@ -168,6 +168,27 @@ orgs.newOrg('dt.basyx', 'eclipse-basyx') {
         default_workflow_permissions: "read",
       },
     },
+    orgs.newRepo('basyx-datalink') {
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
+      description: "Connects assets to Asset Administration Shells: a runtime for the Asset Interfaces Description and Mapping Configuration submodels (AID, AIMC)",
+      topics+: [
+        "basyx",
+        "aas",
+        "assetadministrationshell",
+        "digitaltwin",
+        "iot",
+        "aid",
+        "aimc",
+        "go"
+      ],
+      web_commit_signoff_required: false,
+      has_discussions: true,
+      workflows+: {
+        default_workflow_permissions: "read",
+      },
+    },
     orgs.newRepo('node-red-contrib-aas') {
       allow_merge_commit: true,
       allow_update_branch: false,
