@@ -50,6 +50,15 @@ orgs.newOrg('dt.basyx', 'eclipse-basyx') {
     orgs.newOrgSecret('SIGNPATH_API_TOKEN') {
       value: 'pass:bots/dt.basyx/signpath.io/api-token',
     },
+    orgs.newOrgSecret('ASC_KEY_ID') {
+      value: "pass:bots/dt.basyx/signpath.io/asc-key-id",
+    },
+    orgs.newOrgSecret('ASC_ISSUER_ID') {
+      value: "pass:bots/dt.basyx/signpath.io/asc-issuer-id",
+    },
+    orgs.newOrgSecret('ASC_KEY_P8_BASE64') {
+      value: "pass:bots/dt.basyx/signpath.io/asc-key-p8-base64",
+    },
   ],
   _repositories+:: [
     orgs.newRepo('.github') {
